@@ -42,6 +42,16 @@ brew install vacate
 
 **Repository:** [jcyrus/vacate](https://github.com/jcyrus/vacate)
 
+### skx
+
+Manage AI agent skills in one place and sync them to every agent.
+
+```bash
+brew install skx
+```
+
+**Repository:** [jcyrus/skx](https://github.com/jcyrus/skx)
+
 ## Usage
 
 After installation, you can run any of the tools directly:
@@ -50,6 +60,7 @@ After installation, you can run any of the tools directly:
 ghostwire    # Launch GhostWire
 spektr       # Launch Spektr
 vacate       # Launch Vacate
+skx          # Launch skx
 nebulavault  # Launch NebulaVault
 ```
 

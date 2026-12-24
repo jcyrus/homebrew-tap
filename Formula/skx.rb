@@ -1,7 +1,7 @@
 class Skx < Formula
   desc "Manage AI agent skills in one place and sync them to every agent"
   homepage "https://github.com/jcyrus/skx"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   head "https://github.com/jcyrus/skx.git", branch: "main"
@@ -11,20 +11,20 @@ class Skx < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/jcyrus/skx/releases/download/v#{version}/skx-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "dfdf37039cfa03bb99517e040ca8d47dd7c04820fa06fa9ba76e387f06744b5f"
+      sha256 "bb3db1b11b145d757598ccd3c5384a376708af702bff96a53af4d147f777ac8c"
     else
       url "https://github.com/jcyrus/skx/releases/download/v#{version}/skx-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "c011a7070a27644eee7b50fa77f117516988cbfca12a49eebc7c508ff12330ee"
+      sha256 "721ce692f3a1c7b39f331b56eff4c45c3467df616381e52bbcd9fe8187c855ef"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/jcyrus/skx/releases/download/v#{version}/skx-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "63347df8e5718b8bc2127515b9df1e72d6cbf20d5b08cf34790c38d0baf558d0"
+      sha256 "62f377b9be20edb8d314a08247a4559f5cbe632a722ab2d9a5fcd41cf2cf8b77"
     else
       url "https://github.com/jcyrus/skx/releases/download/v#{version}/skx-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "5a7c76811783c13a5ae69fb013da96ae8674a740ded70b65473899a403c6338e"
+      sha256 "b878200aa78741a2d5aee47274f2b1225ff1ce3ad9da715543a5f03b55b2d6f4"
     end
   end
 

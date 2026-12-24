@@ -1,7 +1,7 @@
 class Spektr < Formula
   desc "Blazing-fast TUI utility for cleaning development artifacts"
   homepage "https://github.com/jcyrus/spektr"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   head "https://github.com/jcyrus/spektr.git", branch: "main"
@@ -11,20 +11,20 @@ class Spektr < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/jcyrus/spektr/releases/download/v#{version}/spektr-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "99f7651bafb50514f332bc5402ccdd8c836acc1be99544ed2fe050760e441381"
+      sha256 "cf8d712c5cadc9188ff7308748c08338c8e9da9eb083e1d5ddeb914e74a99050"
     else
       url "https://github.com/jcyrus/spektr/releases/download/v#{version}/spektr-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "322b0aef06091f57672f27f672667e6b3c8b97fd293959d5916907882a16791a"
+      sha256 "dd539546ad016ef031fec46fa53e60cb4b0a3f5e97ae8612c634a002573a7706"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/jcyrus/spektr/releases/download/v#{version}/spektr-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b8a73e694df464b8c6e9f040602df131757c1fcfaa6ecf3b4383a12b60021a9f"
+      sha256 "4b7ce331d6d734f21b1c2e522dffbdc09930c774a9b979fc59f0f48b538c7cac"
     else
       url "https://github.com/jcyrus/spektr/releases/download/v#{version}/spektr-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c679c92af49dfb66e468febae4fdec56200ecd46299b336315ab2c5c92c2fefc"
+      sha256 "32729fd1efdfc64ab7efa4f41e6033ba246e51b13a799d83b1591da75920418d"
     end
   end
 

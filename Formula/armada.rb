@@ -1,7 +1,7 @@
 class Armada < Formula
   desc "Terminal cockpit for Claude Code, Codex and Antigravity sessions"
   homepage "https://github.com/jcyrus/armada"
-  version "0.1.0"
+  version "0.2.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   head "https://github.com/jcyrus/armada.git", branch: "main"
@@ -12,20 +12,20 @@ class Armada < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/jcyrus/armada/releases/download/v#{version}/armada-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "019569f4a96f9cfecd92c89ad08f7a1a948fa8480bfcde3924ca31f42c64e688"
+      sha256 "365e406c430541aec50cbdcb9cb00ce2a3cba5d1bbf37547da8eb9316d6cb781"
     else
       url "https://github.com/jcyrus/armada/releases/download/v#{version}/armada-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "6a534175a989659ef74af2a6b835f16ade21501d21dd4b52f903f363b98a96de"
+      sha256 "f830c44b585cfbdba29b28ec77236705c50261dbc1717e99c572d147b9cd90d5"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/jcyrus/armada/releases/download/v#{version}/armada-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "7187555063fac5e1db9ee60f6dd869b8542ef0b0fd1d987e05066e4b1ac24c7e"
+      sha256 "9b377673954ea2e451db3400164e99c99820352edbf69f099fe53e85e82a2f04"
     else
       url "https://github.com/jcyrus/armada/releases/download/v#{version}/armada-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "6b95bf6430959107c0c2b68ba5c943eff3f29ed9c810c3f7af7b9d3cafa5e79c"
+      sha256 "c89924b9234ee99d04951dfd05b58bffab849407847ad21a7861cd511345643d"
     end
   end
 
